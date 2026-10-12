@@ -6,7 +6,7 @@
 class InspectorClaude < Formula
   desc "Terminal browser and full-text search for Claude Code transcripts"
   homepage "https://github.com/danielfrey/inspector_claude"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   # Only macOS binaries are published for now; Linux users get a clear error
@@ -15,8 +15,8 @@ class InspectorClaude < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/danielfrey/inspector_claude/releases/download/v0.1.0/inspector_claude-darwin-arm64"
-      sha256 "7f42cf0cd49db585f85f6131853301580c34cba281f0cfd5ded65f706711790c"
+      url "https://github.com/danielfrey/inspector_claude/releases/download/v0.2.0/inspector_claude-darwin-arm64"
+      sha256 "04ef9631a5119e6c0920c3ce7ac44892efdbce7b622fe23f59fbef8ea3821852"
 
       def install
         bin.install "inspector_claude-darwin-arm64" => "inspector_claude"
@@ -24,8 +24,8 @@ class InspectorClaude < Formula
     end
 
     on_intel do
-      url "https://github.com/danielfrey/inspector_claude/releases/download/v0.1.0/inspector_claude-darwin-amd64"
-      sha256 "d45c814b53f3b0b15d6a3a3ea2f810ec4c30d20ec8032a781757cdb33c5be7f4"
+      url "https://github.com/danielfrey/inspector_claude/releases/download/v0.2.0/inspector_claude-darwin-amd64"
+      sha256 "5234996e464e8ae433c5256d0400af31d74db06d2eefed758d78eca059ef629c"
 
       def install
         bin.install "inspector_claude-darwin-amd64" => "inspector_claude"
